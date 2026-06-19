@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience | My Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container">
+      <span class="logo">My Portfolio</span>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experience.html" class="active">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== Page title ===================== -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Experience</span>
+      <h1>Where I've Worked &amp; Studied</h1>
+      <p class="lead">A timeline of activities</p>
+    </div>
+  </section>
+
+  <!-- ===================== Timeline ===================== -->
+  <section style="padding-top:8px;">
+    <div class="container">
+      <p class="timeline-hint">👉 Click an item to see more detail.</p>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <span class="timeline-date">2022-</span>
+            <span class="timeline-title">Kyeonpook National University</span>
+            <span class="timeline-role">• Dept. of Polymer Science & Engineering</span>
+            <span class="timeline-role">• Dept. of Computer Science & Engineering</span>
+
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <span class="timeline-date">2024</span>
+            <span class="timeline-title">GIST Summer Intern</span>
+            <span class="timeline-toggle-icon">▼</span>
+            <span class="timeline-role">• Energy Catalyst and Device Laboratory</span>
+          </div>
+          <div class="timeline-detail">
+            <p>
+              Worked as a summer intern at a Energy Catalyst and Device Lab,
+              gaining hands-on experience with energy-related polymer
+              research and fuel cell.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <span class="timeline-date">2025</span>
+            <span class="timeline-title">Undergraduate Researcher</span>
+            <span class="timeline-toggle-icon">▼</span>
+            <span class="timeline-role">• Polymer Thin Film Laboratory</span>
+          </div>
+          <div class="timeline-detail">
+            <p>
+              Spent six months as an undergraduate researcher,
+              assisting with experiments and data analysis on
+              polymer thin films.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <span class="timeline-date">2026</span>
+            <span class="timeline-title">Tomas Bata University</span>
+            <span class="timeline-toggle-icon">▼</span>
+            <span class="timeline-role">• Exchange Student</span>
+          </div>
+          <div class="timeline-detail">
+            <p>
+              Currently studying as an exchange student in Zlín,
+              Czech Republic, taking polymer engineering courses in
+              an international environment.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <svg class="chain-divider" viewBox="0 0 800 24" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <pattern id="chainPatternExp" width="40" height="24" patternUnits="userSpaceOnUse">
+        <path class="chain-line" d="M0 12 L10 4 L20 20 L30 4 L40 12"/>
+        <circle class="chain-dot" cx="0" cy="12" r="3"/>
+        <circle class="chain-dot" cx="20" cy="20" r="3"/>
+        <circle class="chain-dot" cx="40" cy="12" r="3"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="24" fill="url(#chainPatternExp)"/>
+  </svg>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta">
+        <span>contact: seoyeonji0403@gmail.com</span>
+        <span>&copy; 2026. Final project for Multimedia3 course.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
